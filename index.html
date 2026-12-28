@@ -2,25 +2,36 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Chandrashekhar VP | Backend Developer</title>
 <style>
-:root{--bg:#fbfaf7;--fg:#1c2321;--mu:#5d6965;--ac:#0f6b57;--card:#fff;--ln:#e3e0d8}
-@media(prefers-color-scheme:dark){:root{--bg:#111614;--fg:#e8ecea;--mu:#9aa6a1;--ac:#5fd0b3;--card:#19201d;--ln:#2b3430}}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,sans-serif}
-main{max-width:860px;margin:auto;padding:48px 20px}
-h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin:0 0 12px}h2{margin:48px 0 16px;border-bottom:1px solid var(--ln)}
-a{color:var(--ac)}p,small,span{color:var(--mu)}
-.grid,ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;padding:0;list-style:none}
-article,ol li{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:16px}
-ol b,ol span{display:block}h3{margin:0;font-size:1.05rem}
-ul.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}.tags li{border:1px solid var(--ln);border-radius:20px;padding:3px 12px}
-</style></head><body><main>
-<h1>Chandrashekhar VP</h1>
-<p><b>Backend developer, Python and Django.</b><br>Bengaluru · 4+ years</p><p>I build APIs, background jobs and secure data systems.</p>
-<p><a href="mailto:chandrashekharvp7@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/chandrashekhar-vp">LinkedIn</a> · <a href="https://github.com/ChandrashekharVP">GitHub</a> · <a href="cv.pdf">Download CV</a></p>
-<h2>About</h2><p>I work mainly on the backend. At Kavin Tech I build services for analytics and monitoring platforms with Django, Celery and Redis. My focus is clear API design, reliable background processing and protecting sensitive data.</p>
-<h2>System design</h2><p>A typical flow in a data platform. Slow work runs in the background, so requests stay fast.</p><ol><li><b>Ingest</b><span>APIs accept survey data</span></li><li><b>Validate</b><span>Rules and access checks</span></li><li><b>Orchestrate</b><span>Celery workers, Redis broker</span></li><li><b>Report</b><span>Dashboards and scheduled reports</span></li></ol>
-<h2>Selected work</h2><div class="grid"><article><h3>Health and nutrition monitoring</h3><p>C3MIS, Anusarana and North Star: survey ingestion pipelines, analytics dashboards and scheduled reporting.</p><small>Django · Celery · Redis</small></article><article><h3>Environmental metrics</h3><p>GHG Trend Dashboard: aggregation and visualisation APIs for facility-level metrics.</p><small>Python · REST APIs</small></article><article><h3>Internal automation</h3><p>Celery-driven orchestration for batch processing and operational workflows.</p><small>Celery · Redis</small></article><article><h3>Finance and healthcare dashboards</h3><p>Secure APIs for financial tracking, medical reviews and performance indicators.</p><small>Django · JWT · RBAC</small></article></div>
-<h2>Skills</h2><ul class="tags"><li>Python</li><li>Django</li><li>Django REST Framework</li><li>Django Ninja</li><li>FastAPI</li><li>Celery</li><li>Redis</li><li>PostgreSQL</li><li>MySQL</li><li>JWT</li><li>OAuth 2.0</li><li>RBAC</li><li>AES encryption</li><li>OpenAPI</li><li>Git</li></ul>
-<h2>Experience</h2><p><b>Python Developer, Kavin Tech, Bengaluru</b> · September 2022 to present. Backend services, performance tuning, security, module ownership and code reviews.</p>
+:root{--bg:#fbfaf7;--fg:#17201d;--mu:#55625d;--ac:#0f6b57;--card:#fff;--ln:#e4e1d9}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1412;--fg:#e9eeec;--mu:#9daaa5;--ac:#62d3b5;--card:#171e1b;--ln:#29332f}}
+html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,sans-serif}
+a{color:var(--ac)}nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--ln);z-index:1}
+nav div,main{max-width:880px;margin:auto;padding:0 20px}nav div{display:flex;flex-wrap:wrap;gap:4px 18px;padding-block:10px}nav a{text-decoration:none}
+header{padding:56px 0 8px}h1{font-size:clamp(2.2rem,7vw,3.6rem);line-height:1.05;margin:0 0 10px;letter-spacing:-.02em}
+.role{font-size:1.25rem;margin:0}p,li,small,dd{color:var(--mu)}
+.btn{display:inline-block;border:1px solid var(--ac);border-radius:8px;padding:7px 14px;margin:4px 6px 4px 0;text-decoration:none}.btn.main{background:var(--ac);color:var(--bg)}
+section{padding-top:48px;scroll-margin-top:40px}h2{margin:0 0 16px;font-size:1.5rem}h3{margin:0 0 6px;font-size:1.08rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+article,ol li{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:18px}
+ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;padding:0;list-style:none;counter-reset:s}ol b,ol span{display:block}ol li{counter-increment:s}ol li:before{content:counter(s);color:var(--ac);font-weight:700}
+dt{font-weight:600;margin-top:10px}dd{margin:0}.time{border-left:2px solid var(--ac);padding-left:18px}footer{padding:48px 0 32px;color:var(--mu);border-top:1px solid var(--ln);margin-top:48px}
+</style></head><body>
+<nav><div><a href="#about">About</a><a href="#work">Work</a><a href="#design">System design</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav><main>
+<header><h1>Chandrashekhar VP</h1><p class="role">Backend developer, Python and Django</p><p>Bengaluru · 4+ years</p><p>I build APIs, background jobs and secure data systems.</p>
+<a class="btn main" href="cv.pdf">Download CV</a><a class="btn" href="https://github.com/ChandrashekharVP">GitHub</a><a class="btn" href="https://www.linkedin.com/in/chandrashekhar-vp">LinkedIn</a></header>
+<section id="about"><h2>About</h2><p>I work mainly on the backend. At Kavin Tech I build services for analytics and monitoring platforms with Django, Django REST Framework, Django Ninja, Celery and Redis. My focus is clear API design, reliable background processing and protecting sensitive data.</p>
+<div class="grid"><article><h3>APIs</h3><p>REST APIs with authentication, role-based access and documented contracts.</p></article><article><h3>Background work</h3><p>Celery and Redis pipelines for ingestion, reports and scheduled analytics.</p></article><article><h3>Performance</h3><p>ORM tuning, indexing, pagination and caching.</p></article></div></section>
+<section id="work"><h2>Selected work</h2><div class="grid">
+<article><h3>Health and nutrition monitoring</h3><p>C3MIS, Anusarana and North Star.</p><dl><dt>Need</dt><dd>Collect survey data and report on it.</dd><dt>Backend work</dt><dd>Ingestion pipelines, analytics dashboards and scheduled reports.</dd></dl><small>Django · Celery · Redis</small></article>
+<article><h3>Environmental metrics</h3><p>GHG Trend Dashboard.</p><dl><dt>Need</dt><dd>See trends for each facility.</dd><dt>Backend work</dt><dd>Aggregation and visualisation APIs.</dd></dl><small>Python · REST APIs</small></article>
+<article><h3>Internal automation</h3><p>Batch and operational workflows.</p><dl><dt>Need</dt><dd>Run repeated work without blocking users.</dd><dt>Backend work</dt><dd>Celery-driven orchestration.</dd></dl><small>Celery · Redis</small></article>
+<article><h3>Finance and healthcare dashboards</h3><p>Secure APIs.</p><dl><dt>Need</dt><dd>Handle sensitive records safely.</dd><dt>Backend work</dt><dd>APIs for financial tracking, medical reviews and performance indicators.</dd></dl><small>Django · JWT · RBAC</small></article></div></section>
+<section id="design"><h2>System design</h2><p>A typical flow in a data platform. Slow work runs in the background, so requests stay fast.</p><ol><li><b>Ingest</b><span>APIs accept survey data</span></li><li><b>Validate</b><span>Rules and access checks</span></li><li><b>Orchestrate</b><span>Celery workers, Redis broker</span></li><li><b>Report</b><span>Dashboards and scheduled reports</span></li></ol>
+<div class="grid"><article><h3>Safe retries</h3><p>I aim for tasks that can run twice without creating duplicate data.</p></article><article><h3>Measure first</h3><p>Check queries and timings before adding a cache or an index.</p></article><article><h3>Least access</h3><p>Give each role only what it needs and keep an audit trail.</p></article></div></section>
+<section id="skills"><h2>Skills</h2><div class="grid"><article><h3>Languages and frameworks</h3><p>Python, Django, Django REST Framework, Django Ninja, FastAPI</p></article><article><h3>Data and jobs</h3><p>PostgreSQL, MySQL, Redis, Celery</p></article><article><h3>Security</h3><p>JWT, OAuth 2.0, RBAC, AES encryption</p></article><article><h3>Tools</h3><p>OpenAPI, Git</p></article></div></section>
+<section id="experience"><h2>Experience and education</h2><div class="time"><h3>Python Developer, Kavin Tech, Bengaluru</h3><p>September 2022 to present</p><ul><li>Backend services for analytics and monitoring platforms</li><li>Celery and Redis pipelines for ingestion, reports and scheduled analytics</li><li>API and batch performance tuning</li><li>Authentication, encrypted payloads, role-based access and audit-ready logging</li><li>Module ownership, code reviews and mentoring</li></ul><h3>Diploma in Computer Engineering</h3><p>NTTF Dharwad, 2010 to 2013</p></div></section>
+<section id="contact"><h2>Contact</h2><p>Email: <a href="mailto:chandrashekharvp7@gmail.com">chandrashekharvp7@gmail.com</a></p></section>
+<footer>Chandrashekhar VP · Bengaluru</footer>
 <!-- Visitor analytics: after signing up at goatcounter.com, replace YOURCODE and remove these comment marks.
 <script data-goatcounter="https://YOURCODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 -->
